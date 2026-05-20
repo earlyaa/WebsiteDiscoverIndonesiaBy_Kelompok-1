@@ -1,0 +1,164 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Paradise</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">Explore Paradise</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#destinasi">Destinasi</a></li>
+      <li><a href="#team">Kelompok</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Discover Beautiful Indonesia</h1>
+      <p>
+        Jelajahi tempat-tempat wisata indah yang ada di Indonesia. Dengan nuansa sejuk,
+        aesthetic, dan pengalaman yang tak terlupakan.
+      </p>
+
+      <a href="#destinasi" class="btn">Explore Now!</a>
+    </div>
+  </section>
+
+  <!-- DESTINASI -->
+  <section class="destinasi" id="destinasi">
+
+    <div class="section-title">
+      <h2>Top Destinations</h2>
+      <p>Klik gambar untuk melihat detail wisata</p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card" onclick="openModal(
+      'Pantai Pink',
+      'Pantai Pink memiliki pasir berwarna merah muda yang sangat indah dan menjadi salah satu pantai unik di Indonesia. Tempat ini cocok untuk healing, menikmati sunset, dan berfoto aesthetic.',
+      'photo/pinkbeach.jpg'
+      )">
+        <img src="photo/pinkbeach.jpg" alt="Pantai Pink">
+
+        <div class="card-content">
+          <h3>Pink Beach</h3>
+          <p>Lombok, Indonesia</p>
+        </div>
+      </div>
+
+      <div class="card" onclick="openModal(
+      'Raja Ampat',
+      'Raja Ampat terkenal dengan laut biru jernih, pulau-pulau cantik, dan keindahan bawah laut yang mendunia. Sangat cocok untuk diving dan liburan alam.',
+      'photo/rajaampat.jpg'
+      )">
+        <img src="photo/rajaampat.jpg" alt="Raja Ampat">
+
+        <div class="card-content">
+          <h3>Raja Ampat</h3>
+          <p>Papua Barat</p>
+        </div>
+      </div>
+
+      <div class="card" onclick="openModal(
+      'Danau Toba',
+      'Danau Toba adalah danau vulkanik terbesar di Asia Tenggara dengan pemandangan yang sangat memukau dan suasana yang menenangkan.',
+      'photo/danautoba.jpg'
+      )">
+        <img src="photo/danautoba.jpg" alt="Danau Toba">
+
+        <div class="card-content">
+          <h3>Danau Toba</h3>
+          <p>Sumatera Utara</p>
+        </div>
+      </div>
+
+      <div class="card" onclick="openModal(
+      'Bromo',
+      'Gunung Bromo menawarkan pemandangan sunrise yang sangat terkenal dengan lautan pasir yang luas dan suasana pegunungan yang indah.',
+      'photo/bromo'
+      )">
+        <img src="photo/bromo.jpg" alt="Bromo">
+
+        <div class="card-content">
+          <h3>Gunung Bromo</h3>
+          <p>Jawa Timur</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+    <div class="modal-box">
+
+      <span class="close" onclick="closeModal()">&times;</span>
+
+      <img id="modal-img" src="">
+
+      <div class="modal-text">
+        <h2 id="modal-title"></h2>
+        <p id="modal-desc"></p>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- TEAM -->
+  <section class="team" id="team">
+
+    <div class="section-title">
+      <h2>Our Team</h2>
+      <p>Kelompok Pembuat Website</p>
+    </div>
+
+    <div class="team-container">
+
+      <div class="member">
+        <img src="photo/team1.jpg" alt="Aulia">
+        <h3>A. AULIA SALIM</h3>
+      </div>
+
+      <div class="member">
+        <img src="photo/team2.jpg" alt="Kaisya">
+        <h3>KAISYA ALIFAH ZULMI</h3>
+      </div>
+
+      <div class="member">
+        <img src="photo/team3.jpg" alt="Wandha">
+        <h3>WANDHA ARDIANSYAH</h3>
+      </div>
+
+      <div class="member">
+        <img src="photo/team4.jpg" alt="Kaysan">
+        <h3>MUH. KAYSAN MAHDIY</h3>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Explore Paradise | Designed with ❤</p>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
